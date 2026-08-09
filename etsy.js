@@ -5,7 +5,7 @@
 
 const EtsyAnalyzer = (() => {
 
-    const BACKEND_ENDPOINT = 'http://localhost:3000/api/etsy/analyze';
+    const BACKEND_ENDPOINT = 'https://rfhjfy.onrender.com/api/etsy/analyze';
 
     /**
      * Backend API üzerinden Etsy ürün verilerini çeker.
